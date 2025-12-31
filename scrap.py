@@ -18,7 +18,7 @@
 # 2. git add .
 # 3. git commit -m "your message"
 # 4. git push
-
+import json
 import requests 
 from bs4 import BeautifulSoup 
 url="https://books.toscrape.com/"
@@ -47,5 +47,4 @@ def scrap_books(url):
 
 all_books = scrap_books(url)
 with open('books.json','w', encoding="utf-8") as f:
-    import json
     json.dump(all_books,f,ensure_ascii=False,indent=2)
