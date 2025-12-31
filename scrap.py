@@ -3,9 +3,17 @@
 # python -m pip install beautifulsoup4
 # => parse html data 
 # 
+# first time
 # install git
-# get config --global user,name"sakshyam0100"
-# get config --global user.email"baskotaji01@gmail.com" 
+# git config --global user.name"sakshyam0100"
+# git config --global user.email"baskotaji01@gmail.com" 
+#create repository in github
+#copy paste git code from github in cmd
+#
+#Always
+# git add .
+# git commit -m "your message"
+
 import requests 
 from bs4 import BeautifulSoup 
 url="https://books.toscrape.com/"
